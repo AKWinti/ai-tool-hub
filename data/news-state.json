@@ -1,9 +1,7 @@
 {
-  "date": "2026-11-27",
-  "count": 1,
+  "date": "2026-11-30",
+  "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/20/ais-most-important-protocol-is-getting-a-little-bit-easier-to-use/",
-    "https://techcrunch.com/2026/07/20/x-relaunches-a-rebuilt-android-app-after-year-long-effort/",
     "https://techcrunch.com/2026/07/21/meta-is-testing-an-ai-bedtime-story-app-for-people-with-no-imagination/",
     "https://techcrunch.com/2026/07/21/openai-says-hugging-face-was-breached-by-its-pre-release-models/",
     "https://techcrunch.com/2026/07/21/the-anthropic-physical-intelligence-rumor-roiling-ai-twitter/",
@@ -601,6 +599,8 @@
     "https://openai.com/business/customer-stories/clay-plugins-openai",
     "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
     "https://huggingface.co/blog/training-swarms",
-    "https://huggingface.co/blog/video-trainium3"
+    "https://huggingface.co/blog/video-trainium3",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "https://huggingface.co/blog/allenai/olmicro"
   ]
 }
