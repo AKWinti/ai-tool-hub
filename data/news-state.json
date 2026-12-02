@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/21/the-anthropic-physical-intelligence-rumor-roiling-ai-twitter/",
-    "https://huggingface.co/blog/nvidia/state-of-simulation-for-physical-ai",
     "https://techcrunch.com/2026/07/22/synthesias-ai-training-platform-is-moving-beyond-videos-into-live-coaching/",
     "https://techcrunch.com/2026/07/22/after-shocking-quarter-ibm-insists-that-ai-isnt-killing-the-mainframe/",
     "https://techcrunch.com/2026/07/22/google-justifies-its-massive-ai-spending-with-a-booming-cloud-business/",
@@ -601,6 +599,8 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "https://huggingface.co/blog/allenai/olmicro",
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://openai.com/index/openai-aws-reinvent-2026",
+    "https://huggingface.co/blog/allenai/dr-tulu2"
   ]
 }
