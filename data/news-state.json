@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/22/google-justifies-its-massive-ai-spending-with-a-booming-cloud-business/",
-    "https://techcrunch.com/2026/07/22/servicenow-bets-40m-on-indian-firm-businessnext-at-700m-valuation-to-deepen-banking-ai-push/",
     "https://techcrunch.com/2026/07/22/treasury-threatens-sanctions-after-white-house-claims-moonshot-distilled-anthropics-fable/",
     "https://techcrunch.com/2026/07/22/how-an-openais-human-mistake-led-to-the-ai-powered-hack-on-hugging-face/",
     "https://techcrunch.com/2026/07/23/how-ai-guardrails-are-impeding-the-work-of-offensive-cybersecurity-researchers/",
@@ -601,6 +599,8 @@
     "https://openai.com/index/openai-aws-reinvent-2026",
     "https://huggingface.co/blog/allenai/dr-tulu2",
     "https://huggingface.co/blog/allenai/molmo3",
-    "https://openai.com/business/customer-stories/intuit"
+    "https://openai.com/business/customer-stories/intuit",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
   ]
 }
