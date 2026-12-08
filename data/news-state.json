@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-07",
-  "count": 1,
+  "date": "2026-12-08",
+  "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/23/runway-bets-on-ai-model-routing-as-generative-media-gets-crowded/",
-    "https://techcrunch.com/2026/07/24/i-tried-out-openais-new-ai-keypad-which-will-be-fun-for-coders-and-slightly-mystifying-to-everyone-else/",
     "https://techcrunch.com/2026/07/24/prentis-new-ai-lab-co-founded-by-reid-hoffman-mark-pincus-in-talks-to-raise-100m/",
     "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
     "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
@@ -601,6 +599,8 @@
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "https://openai.com/index/vulnerability-response-with-ai",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
   ]
 }
