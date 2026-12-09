@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/24/prentis-new-ai-lab-co-founded-by-reid-hoffman-mark-pincus-in-talks-to-raise-100m/",
-    "https://techcrunch.com/2026/07/24/why-cognition-bought-poke-ai-personality-is-becoming-a-competitive-advantage/",
     "https://techcrunch.com/2026/07/24/anthropic-launches-opus-5/",
     "https://techcrunch.com/2026/07/24/as-us-weighs-response-to-chinese-ai-industry-urges-against-broad-open-weight-restrictions/",
     "https://techcrunch.com/2026/07/25/the-running-list-major-tech-layoffs-in-2026-where-employers-cited-ai/",
@@ -601,6 +599,8 @@
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "https://openai.com/index/vulnerability-response-with-ai",
-    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
   ]
 }
