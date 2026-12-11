@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-10",
-  "count": 4,
+  "date": "2026-12-11",
+  "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/25/one-fallen-power-line-exposed-a-growing-ai-data-center-problem-heres-how-to-fix-it/",
-    "https://techcrunch.com/2026/07/24/blueskys-ai-assistant-attie-expands-into-an-open-social-research-tool/",
     "https://techcrunch.com/2026/07/24/midjourney-acquired-the-astrology-app-co-star/",
     "https://techcrunch.com/2026/07/26/are-brain-waves-the-next-unlock-for-physical-ai/",
     "https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/",
@@ -601,6 +599,8 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
     "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
   ]
 }
