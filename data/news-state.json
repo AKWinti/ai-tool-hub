@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/24/midjourney-acquired-the-astrology-app-co-star/",
-    "https://techcrunch.com/2026/07/26/are-brain-waves-the-next-unlock-for-physical-ai/",
     "https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/",
     "https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/",
     "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
@@ -601,6 +599,8 @@
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
     "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips"
   ]
 }
