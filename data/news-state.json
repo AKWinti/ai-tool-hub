@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/26/making-sense-of-the-panic-over-chinese-ai/",
-    "https://techcrunch.com/2026/07/26/hugging-face-ceo-calls-for-radical-transparency-after-unprecedented-openai-hack/",
     "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work",
     "https://techcrunch.com/2026/07/27/enigma-raises-70m-to-make-controlling-a-robot-as-easy-as-adjusting-the-volume/",
     "https://techcrunch.com/2026/07/27/anthropics-dario-amodei-responds-doesnt-oppose-open-weight-models-but-fears-chinese-ai/",
@@ -601,6 +599,8 @@
     "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
     "https://openai.com/index/introducing-gpt-6-3-astra",
-    "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://openai.com/index/meet-skydive"
   ]
 }
