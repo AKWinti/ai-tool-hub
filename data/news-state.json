@@ -1,9 +1,7 @@
 {
   "date": "2026-12-16",
-  "count": 2,
+  "count": 4,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/27/anthropics-dario-amodei-responds-doesnt-oppose-open-weight-models-but-fears-chinese-ai/",
-    "https://techcrunch.com/2026/07/27/satya-nadella-says-companies-that-trust-one-ai-for-everything-may-not-survive/",
     "https://techcrunch.com/2026/07/27/microsoft-launches-its-first-cyber-model-and-a-new-agentic-cybersecurity-system/",
     "https://techcrunch.com/2026/07/27/openais-hugging-face-breach-has-reignited-the-debate-over-alignment-and-control/",
     "https://techcrunch.com/2026/07/27/threads-users-can-now-chat-with-meta-ai-in-their-dms/",
@@ -601,6 +599,8 @@
     "https://openai.com/index/norad-tracks-santa-2026",
     "https://openai.com/index/meet-skydive",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "https://openai.com/index/the-judgement-bubble"
+    "https://openai.com/index/the-judgement-bubble",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://openai.com/index/dynamic-weird-machine-programming"
   ]
 }
