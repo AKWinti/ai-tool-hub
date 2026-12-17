@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-16",
-  "count": 5,
+  "date": "2026-12-17",
+  "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/27/openais-hugging-face-breach-has-reignited-the-debate-over-alignment-and-control/",
-    "https://techcrunch.com/2026/07/27/threads-users-can-now-chat-with-meta-ai-in-their-dms/",
     "https://techcrunch.com/2026/07/28/cyera-agrees-to-acquire-oasis-security-for-1b-to-safeguard-proliferating-ai-agents/",
     "https://techcrunch.com/2026/07/28/bot-detection-startup-spur-nabs-200m-from-insight/",
     "https://openai.com/index/scientific-computing-agentic-ai",
@@ -601,6 +599,8 @@
     "https://openai.com/index/the-judgement-bubble",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://openai.com/index/dynamic-weird-machine-programming",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   ]
 }
