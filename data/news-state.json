@@ -1,8 +1,7 @@
 {
   "date": "2026-12-17",
-  "count": 4,
+  "count": 5,
   "seenLinks": [
-    "https://openai.com/index/scientific-computing-agentic-ai",
     "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/",
     "https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises/",
     "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
@@ -601,6 +600,7 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "https://openai.com/business/customer-stories/perfectted",
-    "https://huggingface.co/blog/ibm-research/rad-tfm"
+    "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "https://huggingface.co/blog/allenai/molmo3-vllm"
   ]
 }
