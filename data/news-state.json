@@ -1,8 +1,7 @@
 {
   "date": "2026-12-18",
-  "count": 4,
+  "count": 5,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/29/microsoft-logs-3-2b-from-anthropic-investment-but-openai-was-a-mixed-bag/",
     "https://techcrunch.com/2026/07/29/zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents/",
     "https://techcrunch.com/2026/07/29/discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-techcrunch-disrupt-2026/",
     "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
@@ -601,6 +600,7 @@
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "https://huggingface.co/blog/qwen4-harness-adapters"
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
   ]
 }
