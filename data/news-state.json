@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-17",
-  "count": 5,
+  "date": "2026-12-18",
+  "count": 2,
   "seenLinks": [
-    "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api-3-6-flash-hooks/",
-    "https://techcrunch.com/2026/07/28/fish-audio-raises-50m-seed-to-build-ai-voice-models-for-creators-and-enterprises/",
     "https://techcrunch.com/2026/07/29/microsoft-is-openly-competing-with-openai-anthropic-more-than-ever/",
     "https://techcrunch.com/2026/07/29/mark-zuckerberg-predicts-that-billions-of-people-will-have-personal-ai-agents-in-five-years/",
     "https://techcrunch.com/2026/07/29/microsoft-logs-3-2b-from-anthropic-investment-but-openai-was-a-mixed-bag/",
@@ -601,6 +599,8 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "https://openai.com/business/customer-stories/perfectted",
     "https://huggingface.co/blog/ibm-research/rad-tfm",
-    "https://huggingface.co/blog/allenai/molmo3-vllm"
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
   ]
 }
