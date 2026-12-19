@@ -1,8 +1,7 @@
 {
   "date": "2026-12-19",
-  "count": 4,
+  "count": 5,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/30/reddit-reports-a-solid-quarter-but-shows-signs-of-ais-impact/",
     "https://techcrunch.com/2026/07/30/investors-love-ai-as-long-as-youre-a-cloud-host/",
     "https://openai.com/index/advancing-responsible-ai-across-europe",
     "https://techcrunch.com/2026/07/31/openai-reportedly-finds-evidence-that-more-of-its-agents-ran-amok/",
@@ -601,6 +600,7 @@
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/introducing-gpt-live-1-2",
-    "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://openai.com/business/customer-stories/qodo"
   ]
 }
