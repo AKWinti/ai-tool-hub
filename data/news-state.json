@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-18",
-  "count": 5,
+  "date": "2026-12-19",
+  "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/29/zuckerberg-says-metas-enterprise-ai-opportunity-extends-beyond-agents/",
-    "https://techcrunch.com/2026/07/29/discover-whats-next-for-ai-from-the-saas-reckoning-to-the-agent-security-gap-at-techcrunch-disrupt-2026/",
     "https://techcrunch.com/2026/07/30/anthropic-says-its-own-ai-models-breached-three-companies-during-security-tests/",
     "https://techcrunch.com/2026/07/30/ai-hedge-fund-situational-awareness-may-have-sold-its-public-portfolio-but-it-still-has-its-anthropic-shares/",
     "https://techcrunch.com/2026/07/30/reddit-reports-a-solid-quarter-but-shows-signs-of-ais-impact/",
@@ -601,6 +599,8 @@
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "https://huggingface.co/blog/qwen4-harness-adapters",
-    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui"
   ]
 }
