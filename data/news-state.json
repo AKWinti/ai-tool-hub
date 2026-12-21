@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-19",
-  "count": 5,
+  "date": "2026-12-21",
+  "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/30/investors-love-ai-as-long-as-youre-a-cloud-host/",
-    "https://openai.com/index/advancing-responsible-ai-across-europe",
     "https://techcrunch.com/2026/07/31/openai-reportedly-finds-evidence-that-more-of-its-agents-ran-amok/",
     "https://techcrunch.com/2026/07/31/google-nixes-its-earth-ai-feature-one-day-after-launch-amid-criticism-it-would-spread-misinformation/",
     "https://techcrunch.com/video/sam-altman-isnt-the-only-one-who-wants-to-pump-the-brakes-on-ai/",
@@ -601,6 +599,8 @@
     "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/introducing-gpt-live-1-2",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "https://openai.com/business/customer-stories/qodo"
+    "https://openai.com/business/customer-stories/qodo",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://openai.com/index/voyager"
   ]
 }
