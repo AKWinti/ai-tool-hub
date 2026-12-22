@@ -1,9 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "count": 2,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/31/openai-reportedly-finds-evidence-that-more-of-its-agents-ran-amok/",
-    "https://techcrunch.com/2026/07/31/google-nixes-its-earth-ai-feature-one-day-after-launch-amid-criticism-it-would-spread-misinformation/",
     "https://techcrunch.com/video/sam-altman-isnt-the-only-one-who-wants-to-pump-the-brakes-on-ai/",
     "https://techcrunch.com/2026/07/31/snapchat-no-longer-rewards-fully-ai-generated-spotlight-content/",
     "https://openai.com/index/ten-advances-in-mathematics",
@@ -601,6 +599,8 @@
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "https://openai.com/business/customer-stories/qodo",
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "https://openai.com/index/voyager"
+    "https://openai.com/index/voyager",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "https://openai.com/index/gpt-ada-physics"
   ]
 }
