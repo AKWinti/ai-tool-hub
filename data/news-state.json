@@ -1,9 +1,7 @@
 {
   "date": "2026-12-22",
-  "count": 2,
+  "count": 4,
   "seenLinks": [
-    "https://techcrunch.com/video/sam-altman-isnt-the-only-one-who-wants-to-pump-the-brakes-on-ai/",
-    "https://techcrunch.com/2026/07/31/snapchat-no-longer-rewards-fully-ai-generated-spotlight-content/",
     "https://openai.com/index/ten-advances-in-mathematics",
     "https://techcrunch.com/2026/08/01/judge-denies-xais-request-to-block-minnesota-ban-on-nudify-apps/",
     "https://techcrunch.com/2026/08/01/youtuber-hank-green-says-his-ai-usage-is-not-healthy/",
@@ -601,6 +599,8 @@
     "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "https://openai.com/index/voyager",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "https://openai.com/index/gpt-ada-physics"
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/index/introducing-gpt-6-2-cyber"
   ]
 }
