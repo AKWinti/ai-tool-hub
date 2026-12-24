@@ -1,8 +1,7 @@
 {
-  "date": "2026-12-23",
-  "count": 3,
+  "date": "2026-12-24",
+  "count": 1,
   "seenLinks": [
-    "https://techcrunch.com/2026/07/31/siri-ai-could-come-with-a-paywall-for-power-users/",
     "https://techcrunch.com/2026/07/31/spacex-wont-remove-all-of-xais-unpermitted-turbines-for-another-year/",
     "https://techcrunch.com/2026/08/02/sam-altman-and-ais-decel-debate/",
     "https://techcrunch.com/2026/08/03/a-marc-benioff-backed-startup-thinks-ai-can-solve-the-ai-deployment-problem/",
@@ -601,6 +600,7 @@
     "https://openai.com/index/opening-an-openai-office-in-canada",
     "https://openai.com/index/chatgpt-financial-services-updates",
     "https://openai.com/index/openai-safety-cases-update",
-    "https://openai.com/index/animating-worlds"
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ]
 }
